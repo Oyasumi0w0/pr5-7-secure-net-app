@@ -1,0 +1,8 @@
+server/certs/
+server/logs/
+server/users.json
+__pycache__/
+*.pyc
+.venv/
+report.json
+report.html
