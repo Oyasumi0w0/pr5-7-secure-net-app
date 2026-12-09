@@ -15,8 +15,10 @@ pip install -r requirements.txt
 # Облікові записи (users.json не зберігається в git — генерується локально)
 python server/scripts/seed_users.py
 
-# Сертифікати
+# Сертифікати (Linux/macOS — потрібен bash і openssl)
 bash server/scripts/gencerts.sh
+# Windows (якщо немає bash) — той самий результат через Python:
+python server/scripts/gencerts.py
 
 # Сервер (TLS)
 uvicorn server.app:app --host 127.0.0.1 --port 8443 \
