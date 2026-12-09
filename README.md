@@ -1,7 +1,5 @@
 # ПР №5-7. Розробка безпечних мережевих застосунків
 
-> Це **поради**, а не інструкція; можливі неточності. Перевіряйте офіційну документацію.
-
 ## Компоненти
 - **server/** FastAPI: TLS, bcrypt‑паролі, JWT (HS256), опційний TOTP (pyotp), rate‑limit, JSON‑логи.
 - **client/** CLI на requests: echo http/https, login/JWT, MFA, brute‑force тест, бенчмарки.
@@ -48,12 +46,3 @@ python client/client.py brute --user alice --wrong 20 --ca server/certs/ca.crt
 python client/bench.py --n 200 --https --ca server/certs/ca.crt
 python client/bench.py --n 200
 ```
-
-## Звіт: що додати
-- Топологія вузлів і IP, порти.
-- TLS параметри (версія, cipher, SAN) і результат верифікації на клієнті.
-- Політика JWT (тривалість, алгоритм), сценарії 401/403/expired.
-- MFA (секрет, URI, валідація OTP), ризики.
-- Політика rate‑limit і результати тестів (429), вплив на UX.
-- Витяги з логів та результат `tools/analyze_logs.py`.
-- Висновки продуктивності HTTP vs HTTPS.
